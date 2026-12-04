@@ -1,131 +1,50 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="TripTales - Share your travel adventures and discover stories from around the world.">
-    <title>TripTales | Your Journey, Your Story</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090914"><title>BookMyShowcase — Experiences, Unlocked</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
 </head>
 <body>
-
-    <header class="navbar">
-        <a href="#" class="logo">✈ Trip<span>Tales</span></a>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#stories">Stories</a>
-            <a href="#write">Write a Story</a>
-        </nav>
-        <a href="#write" class="nav-button">Share Your Journey</a>
-    </header>
-
-    <main>
-        <!-- Hero Section -->
-        <section class="hero" id="home">
-            <div class="hero-content">
-                <p class="eyebrow">✦ EVERY JOURNEY HAS A STORY</p>
-                <h1>Explore the world.<br>
-                    <span>Share your story.</span>
-                </h1>
-                <p class="hero-description">
-                    Discover new places, capture unforgettable moments
-                    and inspire others with your travel experiences.
-                </p>
-                <a href="#write" class="primary-button">Start Your Story →</a>
-            </div>
-        </section>
-
-        <!-- Stories Section -->
-        <section class="stories-section" id="stories">
-            <div class="section-heading">
-                <div>
-                    <p class="eyebrow">THE TRAVEL DIARIES</p>
-                    <h2>Stories from <span>everywhere.</span></h2>
-                    <p>Little adventures, unforgettable memories.</p>
-                </div>
-                <span class="story-count" id="storyCount">0 Stories</span>
-            </div>
-
-            <div class="stories-grid" id="storiesContainer">
-                <div class="empty-state" id="emptyState">
-                    <div class="empty-icon">🌍</div>
-                    <h3>Your adventure starts here!</h3>
-                    <p>No stories yet. Be the first to share your journey.</p>
-                    <a href="#write">Write your first story →</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Write Story Section -->
-        <section class="write-section" id="write">
-            <div class="write-container">
-                <div class="write-intro">
-                    <p class="eyebrow">YOUR NEXT CHAPTER</p>
-                    <h2>Every trip deserves <span>a tale.</span></h2>
-                    <p>
-                        Have a beautiful travel memory? Put it into words
-                        and let the world experience it with you.
-                    </p>
-                    <div class="write-decoration">✈</div>
-                </div>
-
-                <form id="storyForm" class="story-form" novalidate>
-                    <h3>Share your adventure</h3>
-                    <p class="form-subtitle">Tell us about your unforgettable journey.</p>
-
-                    <div class="form-group">
-                        <label for="storyTitle">Story Title</label>
-                        <input
-                            type="text"
-                            id="storyTitle"
-                            placeholder="e.g. A Weekend in the Mountains"
-                            maxlength="100"
-                            required
-                        >
-                    </div>
-
-                    <div class="form-group">
-                        <label for="storyLocation">Destination</label>
-                        <input
-                            type="text"
-                            id="storyLocation"
-                            placeholder="e.g. Ooty, India"
-                            maxlength="100"
-                        >
-                    </div>
-
-                    <div class="form-group">
-                        <label for="storyContent">Your Travel Story</label>
-                        <textarea
-                            id="storyContent"
-                            rows="7"
-                            placeholder="Describe your journey, the places you explored and the memories you made..."
-                            maxlength="5000"
-                            required
-                        ></textarea>
-                        <small>Maximum 5000 characters.</small>
-                    </div>
-
-                    <p id="formMessage" class="form-message" role="alert" aria-live="polite"></p>
-
-                    <button type="submit" class="submit-button">
-                        Publish My Story ✈
-                    </button>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <a href="#home" class="logo footer-logo">✈ Trip<span>Tales</span></a>
-        <p>Made for explorers, dreamers and storytellers.</p>
-        <p class="copyright">© 2026 TripTales. Every journey tells a story.</p>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
-</html>
+<div class="grain"></div><header class="header">
+ <a class="logo" href="index.html"><span class="logo-icon">✳</span> BOOKMY<span>SHOWCASE</span></a>
+ <nav class="main-nav"><a class="active" href="#discover">Discover</a><a href="#categories">Categories</a><a href="#offers">Offers</a></nav>
+ <div class="header-actions"><button class="icon-btn" id="searchFocus" aria-label="Search">⌕</button><a class="avatar-link" href="login.html" id="accountLink"><span class="avatar">G</span><span id="accountLabel">Sign in</span></a></div>
+</header>
+<main>
+<section class="hero" id="discover">
+ <div class="hero-copy">
+  <div class="kicker"><span class="pulse"></span> THE CITY IS YOUR PLAYGROUND</div>
+  <h1>Don't just<br>watch life.<br><span class="gradient">Be there.</span></h1>
+  <p class="hero-sub">The front row to everything worth feeling. Discover live music, edge-of-your-seat sport, culture and nights you'll talk about.</p>
+  <div class="hero-actions"><a class="btn btn-primary" href="#events">Explore experiences <span>↗</span></a><a class="quiet-link" href="#categories">Browse categories <span>↓</span></a></div>
+  <div class="hero-proof"><div class="proof-avatars"><i>A</i><i>R</i><i>K</i><i>+</i></div><span><b>Your next favourite memory</b><small>is only a ticket away.</small></span></div>
+ </div>
+ <div class="hero-visual">
+  <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+  <div class="feature-poster"><div class="poster-top"><span>EXPERIENCE NO. 001</span><span>LIVE / LOUD</span></div><div class="poster-glow"></div><div class="poster-copy"><small>ONE NIGHT. ALL THE FEELS.</small><strong>MAKE<br>IT<br><em>ICONIC.</em></strong></div><div class="poster-foot"><span>BOOK YOUR MOMENT</span><span>✳</span></div></div>
+  <div class="float-card float-live"><span class="live-pill">● LIVE ENERGY</span><b>Feel every beat.</b><small>Music · Sport · Culture</small></div>
+  <div class="float-card float-date"><span class="date-day">24</span><span><b>DEC</b><small>Save the date</small></span></div>
+ </div>
+</section>
+<section class="ticker"><div>✳ LIVE MUSIC <b>✳</b> CRICKET <b>✳</b> FOOTBALL <b>✳</b> COMEDY <b>✳</b> FESTIVALS <b>✳</b> ESPORTS <b>✳</b> THEATRE <b>✳</b> LIVE MUSIC <b>✳</b> CRICKET <b>✳</b> FOOTBALL <b>✳</b></div></section>
+<section class="section" id="categories"><div class="section-head"><div><span class="eyebrow">PICK YOUR PLAYLIST</span><h2>What are you <span class="gradient">in the mood for?</span></h2></div><p>One place. Every kind of unforgettable.</p></div>
+ <div class="category-grid">
+  <button class="category-tile cat-music" data-filter="Music"><span class="cat-icon">♫</span><span><b>Music & nightlife</b><small>Concerts · DJ · EDM</small></span><i>↗</i></button>
+  <button class="category-tile cat-sport" data-filter="Sports"><span class="cat-icon">⚽</span><span><b>Sports arena</b><small>Cricket · Football · More</small></span><i>↗</i></button>
+  <button class="category-tile cat-stage" data-filter="Stage"><span class="cat-icon">✧</span><span><b>Stage & screen</b><small>Comedy · Theatre · Movies</small></span><i>↗</i></button>
+  <button class="category-tile cat-culture" data-filter="Culture"><span class="cat-icon">✺</span><span><b>Culture & lifestyle</b><small>Food · Art · Workshops</small></span><i>↗</i></button>
+  <button class="category-tile cat-play" data-filter="Gaming"><span class="cat-icon">⌘</span><span><b>Gaming & esports</b><small>Tournaments · Fan meets</small></span><i>↗</i></button>
+ </div>
+</section>
+<section class="section events-section" id="events"><div class="section-head event-head"><div><span class="eyebrow">THE LINE-UP</span><h2>Find your <span class="gradient">next big thing.</span></h2></div><div class="search-box"><span>⌕</span><input id="eventSearch" type="search" placeholder="Search events, teams, artists..."></div></div>
+ <div class="filter-row" id="filterRow"><button class="filter-chip selected" data-filter="All">All events</button><button class="filter-chip" data-filter="Music">Music</button><button class="filter-chip" data-filter="Sports">Sports</button><button class="filter-chip" data-filter="Stage">Stage & screen</button><button class="filter-chip" data-filter="Culture">Culture</button><button class="filter-chip" data-filter="Gaming">Gaming</button></div>
+ <div class="events-grid" id="eventsGrid"></div><p class="empty-state" id="emptyState" hidden>No experiences found. Try another search or category.</p>
+</section>
+<section class="offer-section" id="offers"><div class="offer-art"><div class="offer-orb"></div><span class="offer-stamp">LIMITED<br>TIME ✳</span><div class="offer-big">GOOD<br>PLANS.<br><em>BETTER<br>DEALS.</em></div></div><div class="offer-copy"><span class="eyebrow">A LITTLE EXTRA MAGIC</span><h2>More moments.<br><span class="gradient">Less spend.</span></h2><p>Unlock special savings on your next outing. Choose an offer at checkout and make the most of your night.</p><div class="coupon-preview"><div><small>YOUR FIRST BOOKING</small><b>SHOWTIME10</b></div><span>10% OFF</span></div><div class="coupon-preview"><div><small>GROUP PLANS</small><b>CREW15</b></div><span>15% OFF</span></div><a class="btn btn-primary" href="#events">Find an event <span>↗</span></a><small class="disclaimer">Demo offers · Terms and minimum spend apply as shown at checkout.</small></div></section>
+<section class="closing"><span class="eyebrow">YOUR SEAT IS WAITING</span><h2>Make tonight<br><span class="gradient">a story.</span></h2><a class="btn btn-primary" href="#events">Book your experience ↗</a></section>
+</main>
+<footer><a class="logo" href="#"><span class="logo-icon">✳</span> BOOKMY<span>SHOWCASE</span></a><p>Find the feeling. Book the moment.</p><span>© 2026 BookMyShowcase · Demo platform</span></footer>
+</body></html>
